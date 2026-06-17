@@ -5,6 +5,7 @@ import { Home } from "./pages/Home";
 import { Courses } from "./pages/Courses";
 import { About } from "./pages/About";
 import { Contact } from "./pages/Contact";
+import { Cart } from "./pages/cart";
 export default function App() {
   return (
     <main className="container py-4">
@@ -14,6 +15,7 @@ export default function App() {
         <Route path="/cursos" element={<Courses />} />
         <Route path="/nosotros" element={<About />} />
         <Route path="/contacto" element={<Contact />} />
+        <Route path="/carrito" element={<Cart />} />
       </Routes>
     </main>
   );
